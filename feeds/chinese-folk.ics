@@ -1,0 +1,2212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BlandAlpha//Extra Holidays Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:补充节日 · 传统民俗
+X-WR-CALNAME:补充节日 · 传统民俗
+DESCRIPTION:腊八、南北小年、破五迎财神、元宵、龙抬头、
+ 上巳、七夕、中元、重阳、寒衣与冬至
+X-WR-CALDESC:腊八、南北小年、破五迎财神、元宵、龙抬头
+ 、上巳、七夕、中元、重阳、寒衣与冬至
+X-WR-TIMEZONE:Asia/Shanghai
+X-APPLE-CALENDAR-COLOR:#B33A3A
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:laba-festival-2024-01-18@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240118
+DTEND;VALUE=DATE:20240119
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2024-02-02@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240202
+DTEND;VALUE=DATE:20240203
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2024-02-03@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2024-02-14@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240214
+DTEND;VALUE=DATE:20240215
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2024-02-24@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2024-03-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240311
+DTEND;VALUE=DATE:20240312
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2024-04-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2024-08-10@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2024-08-18@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2024-10-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20241011
+DTEND;VALUE=DATE:20241012
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2024-11-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20241101
+DTEND;VALUE=DATE:20241102
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2024-11-15@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2024-12-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2025-01-07@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250107
+DTEND;VALUE=DATE:20250108
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2025-01-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250122
+DTEND;VALUE=DATE:20250123
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2025-01-23@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250123
+DTEND;VALUE=DATE:20250124
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2025-02-02@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2025-02-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2025-03-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2025-03-31@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250331
+DTEND;VALUE=DATE:20250401
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2025-08-29@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2025-09-06@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2025-10-29@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2025-11-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20251120
+DTEND;VALUE=DATE:20251121
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2025-12-04@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2025-12-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2026-01-26@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2026-02-10@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2026-02-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2026-02-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2026-03-03@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2026-03-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2026-04-19@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2026-08-19@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2026-08-27@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2026-10-18@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2026-11-09@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2026-11-23@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2026-12-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2027-01-15@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2027-01-30@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2027-01-31@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2027-02-10@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2027-02-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2027-03-09@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2027-04-09@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2027-08-08@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2027-08-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2027-10-08@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2027-10-29@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2027-11-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2027-12-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2028-01-04@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2028-01-19@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2028-01-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2028-01-30@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2028-02-09@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2028-02-26@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2028-03-28@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2028-08-26@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280826
+DTEND;VALUE=DATE:20280827
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2028-09-03@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2028-10-26@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2028-11-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2028-11-30@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2028-12-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2029-01-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2029-02-06@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2029-02-07@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290207
+DTEND;VALUE=DATE:20290208
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2029-02-17@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290217
+DTEND;VALUE=DATE:20290218
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2029-02-27@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2029-03-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290316
+DTEND;VALUE=DATE:20290317
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2029-04-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290416
+DTEND;VALUE=DATE:20290417
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2029-08-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290816
+DTEND;VALUE=DATE:20290817
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2029-08-24@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2029-10-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2029-11-06@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20291106
+DTEND;VALUE=DATE:20291107
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2029-11-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20291120
+DTEND;VALUE=DATE:20291121
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2029-12-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20291222
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2030-01-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300111
+DTEND;VALUE=DATE:20300112
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2030-01-26@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300126
+DTEND;VALUE=DATE:20300127
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2030-01-27@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300127
+DTEND;VALUE=DATE:20300128
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2030-02-07@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300207
+DTEND;VALUE=DATE:20300208
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2030-02-17@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300217
+DTEND;VALUE=DATE:20300218
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2030-03-05@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2030-04-05@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300405
+DTEND;VALUE=DATE:20300406
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2030-08-05@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300805
+DTEND;VALUE=DATE:20300806
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2030-08-13@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20300813
+DTEND;VALUE=DATE:20300814
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2030-10-05@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20301005
+DTEND;VALUE=DATE:20301006
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2030-10-27@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20301027
+DTEND;VALUE=DATE:20301028
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2030-11-10@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20301110
+DTEND;VALUE=DATE:20301111
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2030-12-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20301222
+DTEND;VALUE=DATE:20301223
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2031-01-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310102
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2031-01-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310116
+DTEND;VALUE=DATE:20310117
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2031-01-17@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310117
+DTEND;VALUE=DATE:20310118
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2031-01-27@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310127
+DTEND;VALUE=DATE:20310128
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2031-02-06@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310206
+DTEND;VALUE=DATE:20310207
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2031-02-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310222
+DTEND;VALUE=DATE:20310223
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2031-03-25@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310325
+DTEND;VALUE=DATE:20310326
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2031-08-24@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310824
+DTEND;VALUE=DATE:20310825
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2031-09-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20310901
+DTEND;VALUE=DATE:20310902
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2031-10-24@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20311024
+DTEND;VALUE=DATE:20311025
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2031-11-15@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20311115
+DTEND;VALUE=DATE:20311116
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2031-11-29@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20311129
+DTEND;VALUE=DATE:20311130
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2031-12-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20311222
+DTEND;VALUE=DATE:20311223
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2032-01-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320120
+DTEND;VALUE=DATE:20320121
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2032-02-04@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320204
+DTEND;VALUE=DATE:20320205
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2032-02-05@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320205
+DTEND;VALUE=DATE:20320206
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2032-02-15@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320215
+DTEND;VALUE=DATE:20320216
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2032-02-25@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320225
+DTEND;VALUE=DATE:20320226
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2032-03-13@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320313
+DTEND;VALUE=DATE:20320314
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2032-04-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320412
+DTEND;VALUE=DATE:20320413
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2032-08-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320812
+DTEND;VALUE=DATE:20320813
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2032-08-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20320820
+DTEND;VALUE=DATE:20320821
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2032-10-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20321012
+DTEND;VALUE=DATE:20321013
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2032-11-03@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20321103
+DTEND;VALUE=DATE:20321104
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2032-11-17@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20321117
+DTEND;VALUE=DATE:20321118
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2032-12-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20321221
+DTEND;VALUE=DATE:20321222
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2033-01-08@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330108
+DTEND;VALUE=DATE:20330109
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2033-01-23@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330123
+DTEND;VALUE=DATE:20330124
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2033-01-24@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330124
+DTEND;VALUE=DATE:20330125
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2033-02-04@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330204
+DTEND;VALUE=DATE:20330205
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2033-02-14@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330214
+DTEND;VALUE=DATE:20330215
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2033-03-02@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330302
+DTEND;VALUE=DATE:20330303
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2033-04-02@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330402
+DTEND;VALUE=DATE:20330403
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2033-08-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330801
+DTEND;VALUE=DATE:20330802
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2033-08-09@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20330809
+DTEND;VALUE=DATE:20330810
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2033-10-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20331001
+DTEND;VALUE=DATE:20331002
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2033-10-23@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20331023
+DTEND;VALUE=DATE:20331024
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2033-11-06@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20331106
+DTEND;VALUE=DATE:20331107
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2033-12-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20331221
+DTEND;VALUE=DATE:20331222
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2034-01-27@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340127
+DTEND;VALUE=DATE:20340128
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2034-02-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340211
+DTEND;VALUE=DATE:20340212
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2034-02-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340212
+DTEND;VALUE=DATE:20340213
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2034-02-23@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340223
+DTEND;VALUE=DATE:20340224
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2034-03-05@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340305
+DTEND;VALUE=DATE:20340306
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2034-03-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340321
+DTEND;VALUE=DATE:20340322
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2034-04-21@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340421
+DTEND;VALUE=DATE:20340422
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2034-08-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340820
+DTEND;VALUE=DATE:20340821
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2034-08-28@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20340828
+DTEND;VALUE=DATE:20340829
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2034-10-20@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20341020
+DTEND;VALUE=DATE:20341021
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2034-11-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20341111
+DTEND;VALUE=DATE:20341112
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2034-11-25@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20341125
+DTEND;VALUE=DATE:20341126
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2034-12-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20341222
+DTEND;VALUE=DATE:20341223
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:laba-festival-2035-01-16@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350116
+DTEND;VALUE=DATE:20350117
+SUMMARY:腊八节
+DESCRIPTION:Laba Festival｜农历腊月初八\n“小孩小孩你别馋，
+ 过了腊八就是年。”喝腊八粥、泡腊八蒜，拉开了过年
+ 序幕。\n分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-xiaonian-2035-01-31@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350131
+DTEND;VALUE=DATE:20350201
+SUMMARY:北方小年
+DESCRIPTION:Northern Little New Year｜农历腊月廿三\n北方传统祭
+ 灶日，吃灶糖、大扫除，准备迎接春节。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-xiaonian-2035-02-01@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350201
+DTEND;VALUE=DATE:20350202
+SUMMARY:南方小年
+DESCRIPTION:Southern Little New Year｜农历腊月廿四\n南方传统祭
+ 灶掸尘日，辞旧迎新备年货。\n分类：中国传统民俗（苹
+ 果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:powu-god-of-wealth-2035-02-12@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350212
+DTEND;VALUE=DATE:20350213
+SUMMARY:破五 · 迎财神
+DESCRIPTION:Day of the God of Wealth｜农历正月初五\n民俗“破五
+ 节”，迎财神、吃饺子，商铺多于此日开市。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lantern-festival-2035-02-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350222
+DTEND;VALUE=DATE:20350223
+SUMMARY:元宵节
+DESCRIPTION:Lantern Festival｜农历正月十五\n上元佳节，吃汤圆
+ /元宵、赏花灯、猜灯谜，标志着春节圆满收官。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:longtaitou-2035-03-11@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350311
+DTEND;VALUE=DATE:20350312
+SUMMARY:龙抬头
+DESCRIPTION:Dragon Head-Raising Day｜农历二月初二\n春龙节，“
+ 二月二，龙抬头”，民间素有剃龙头、吃春饼的习俗。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:shangsi-festival-2035-04-10@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350410
+DTEND;VALUE=DATE:20350411
+SUMMARY:上巳节（三月三）
+DESCRIPTION:Shangsi Festival｜农历三月初三\n古老的春日踏青与
+ 祓禊佳节，亦是壮族等民族盛大的“三月三”歌圩节。\n
+ 分类：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-festival-2035-08-10@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350810
+DTEND;VALUE=DATE:20350811
+SUMMARY:七夕节
+DESCRIPTION:Qixi Festival｜农历七月初七\n中国传统情人节与乞
+ 巧节，牛郎织女鹊桥相会之夜。\n分类：中国传统民俗（
+ 苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongyuan-festival-2035-08-18@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20350818
+DTEND;VALUE=DATE:20350819
+SUMMARY:中元节
+DESCRIPTION:Zhongyuan Festival｜农历七月十五\n传统祭祖与放河
+ 灯的民俗节日，追思先人。\n分类：中国传统民俗（苹果
+ 未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-festival-2035-10-09@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20351009
+DTEND;VALUE=DATE:20351010
+SUMMARY:重阳节
+DESCRIPTION:Double Ninth Festival｜农历九月初九\n登高望远、赏
+ 菊插茱萸，也是法定“老年节”（敬老节）。\n分类：中
+ 国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyi-festival-2035-10-31@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20351031
+DTEND;VALUE=DATE:20351101
+SUMMARY:寒衣节
+DESCRIPTION:Winter Clothing Day｜农历十月初一\n中国传统祭祀节
+ 日，天气转寒，寄托对逝去亲人的思念。\n分类：中国传
+ 统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiayuan-festival-2035-11-14@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20351114
+DTEND;VALUE=DATE:20351115
+SUMMARY:下元节
+DESCRIPTION:Xiayuan Festival｜农历十月十五\n三元节之一（上元
+ 天官、中元地官、下元水官），传统祈福消灾日。\n分类
+ ：中国传统民俗（苹果未覆盖）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-solstice-2035-12-22@holidays-calendar.blandalpha.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20351222
+DTEND;VALUE=DATE:20351223
+SUMMARY:冬至
+DESCRIPTION:Winter Solstice｜二十四节气（约12月21-22日）\n“冬
+ 至大如年”，北吃饺子、南吃汤圆，北半球白昼最短之
+ 日，自此数九寒天。\n分类：中国传统民俗（苹果未覆盖
+ ）
+CATEGORIES:传统民俗
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

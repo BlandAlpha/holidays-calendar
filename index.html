@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>国际与补充节日日历 · Extra Holidays ICS</title>
+  <meta name="description" content="补充 Apple 中国大陆节假日未覆盖的西方节日、亲情国际纪念日、中国传统民俗与现代生活节日，支持 iPhone、Mac、Google Calendar 与 Outlook 一键订阅（2024–2035）。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#almanac">跳到节日总览</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">暦</span>
+        <span class="brand-name">补充节日日历</span>
+      </div>
+      <nav class="header-nav" aria-label="页面导航">
+        <a href="#subscribe">订阅地址</a>
+        <a href="#almanac">节日一览</a>
+        <a href="#guide">订阅教程</a>
+        <a href="https://github.com/BlandAlpha/holidays-calendar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换深色或浅色主题" title="切换深色/浅色主题">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">2024 – 2035 · RFC 5545 标准 ICS 日历订阅</p>
+          <h1>补齐苹果中国节假日<br>缺失的那些重要日子</h1>
+          <p class="hero-lead">
+            收录西方节日、亲情与国际纪念日、中国传统民俗（腊八、小年、元宵、七夕、冬至等）及现代生活节点，共 <strong id="stat-types">53</strong> 个精选节日，与系统自带「中国大陆节假日」零重复，自动同步至 iPhone、Mac、Google Calendar 与 Outlook。
+          </p>
+
+          <div class="hero-actions" id="subscribe">
+            <a id="btn-apple-sub" class="btn btn-primary" href="webcal://blandalpha.github.io/holidays-calendar/holidays.ics">
+              <span>一键订阅（Apple 日历）</span>
+            </a>
+            <button id="btn-copy-main" class="btn btn-secondary" type="button" data-copy-path="holidays.ics">
+              <span>复制订阅链接</span>
+            </button>
+            <a class="btn btn-ghost" href="holidays.ics" download="holidays.ics">
+              <span>下载 .ics</span>
+            </a>
+          </div>
+
+          <div class="url-bar" aria-label="完整日历订阅链接">
+            <span class="url-label">HTTPS</span>
+            <code id="main-ics-url">https://blandalpha.github.io/holidays-calendar/holidays.ics</code>
+            <button class="url-copy-mini" type="button" data-copy-path="holidays.ics" aria-label="复制完整订阅链接">复制</button>
+          </div>
+        </div>
+
+        <aside class="spotlight-card" aria-labelledby="spotlight-heading">
+          <div class="spotlight-header">
+            <span id="spotlight-heading" class="spotlight-kicker">近期将至</span>
+            <time id="today-label" class="today-date"></time>
+          </div>
+          <div id="spotlight-list" class="spotlight-list">
+            <p class="loading-hint">正在计算近期节日…</p>
+          </div>
+          <div class="spotlight-footer">
+            <span>覆盖 <strong id="stat-years">12</strong> 年（<strong id="stat-events">636</strong> 条日程）</span>
+            <span>空闲状态 · 不占日程忙闲</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="feeds-section" aria-labelledby="feeds-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="feeds-heading">按主题单独订阅</h2>
+            <p class="section-desc">如果不需要全部节日，也可以按分类只订阅你关心的日历源，每个分类拥有独立日历颜色。</p>
+          </div>
+        </div>
+        <div id="feeds-grid" class="feeds-grid"></div>
+      </div>
+    </section>
+
+    <section class="almanac-section" id="almanac" aria-labelledby="almanac-heading">
+      <div class="container">
+        <div class="section-head almanac-head">
+          <div>
+            <h2 id="almanac-heading">年度节日总览</h2>
+            <p class="section-desc">支持按年份、分类或关键词检索，农历与浮动节日（复活节、母亲节、父亲节、感恩节、冬至等）均已逐年精确换算。</p>
+          </div>
+          <div class="year-control">
+            <label for="year-select" class="sr-only">选择年份</label>
+            <button id="year-prev" class="year-step" type="button" aria-label="上一年">‹</button>
+            <select id="year-select" class="year-select" aria-label="年份选择"></select>
+            <button id="year-next" class="year-step" type="button" aria-label="下一年">›</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div id="category-tabs" class="filter-group" role="tablist" aria-label="节日分类筛选"></div>
+          <div class="search-wrap">
+            <label for="search-input" class="sr-only">搜索节日</label>
+            <input id="search-input" type="search" placeholder="搜索节日名、英文名或习俗（如 复活节 / 腊八 / Halloween）" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="result-meta">
+          <span id="result-count">正在加载节日列表…</span>
+          <button id="btn-jump-upcoming" class="text-btn" type="button">定位到近期节日</button>
+        </div>
+
+        <div id="months-container" class="months-container"></div>
+      </div>
+    </section>
+
+    <section class="guide-section" id="guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="guide-heading">如何在各平台订阅</h2>
+            <p class="section-desc">订阅后无需手动导入，后续增补节日或延展年份时，日历应用会自动刷新同步。</p>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <details class="guide-item" open>
+            <summary>iPhone / iPad（Apple 日历）</summary>
+            <ol>
+              <li>直接点击页面顶部的<strong>「一键订阅（Apple 日历）」</strong>按钮，在弹窗中轻点「订阅」。</li>
+              <li>或复制 HTTPS 链接，打开系统「日历」App → 底部「日历」→「添加日历」→「添加订阅日历」→ 粘贴链接。</li>
+            </ol>
+          </details>
+
+          <details class="guide-item" open>
+            <summary>Mac（macOS 日历）</summary>
+            <ol>
+              <li>点击「一键订阅」自动唤起 macOS 日历，或打开日历后按下 <kbd>⌥</kbd> + <kbd>⌘</kbd> + <kbd>S</kbd>（新建日历订阅）。</li>
+              <li>粘贴订阅链接，建议将「自动刷新」设为<strong>每周</strong>，位置选择「iCloud」即可多设备同步。</li>
+            </ol>
+          </details>
+
+          <details class="guide-item">
+            <summary>Google Calendar（网页 / Android）</summary>
+            <ol>
+              <li>复制页面中的 HTTPS 订阅链接。</li>
+              <li>在电脑端打开 Google Calendar → 左侧「其他日历」旁的 <strong>+</strong> →「通过网址」→ 粘贴并添加日历，手机端会自动同步。</li>
+            </ol>
+          </details>
+
+          <details class="guide-item">
+            <summary>Outlook / 飞书 / 第三方日历</summary>
+            <ol>
+              <li>在「添加日历」中选择「从网络订阅 / 通过 URL 订阅」。</li>
+              <li>粘贴完整的 <code>https://.../*.ics</code> 链接保存即可。</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>开源托管于 <a href="https://github.com/BlandAlpha/holidays-calendar" target="_blank" rel="noopener noreferrer">BlandAlpha/holidays-calendar</a> · 通过脚本自动校验农历与节气日期</p>
+      <p class="footer-note">提示：不含元旦、除夕、春节、清明、劳动节、端午、中秋、国庆，避免与 Apple 系统中国大陆节假日重复。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
